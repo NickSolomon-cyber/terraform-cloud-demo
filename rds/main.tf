@@ -13,6 +13,8 @@ data "terraform_remote_state" "vpc" {
 
 resource "aws_db_subnet_group" "terraform-cloud-demo" {
   name       = "terraform-cloud-demo"
-  subnet_ids = "aws_subnet.frontend.id, aws_subnet.backend.id"
+  subnet_ids = 
+    aws_subnet.frontend.id
+    aws_subnet.backend.id"
     
 }
