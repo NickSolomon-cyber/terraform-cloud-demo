@@ -21,6 +21,7 @@ module "security_group" {
       ip_protocol = "-1"
       cidr_ipv4   = "0.0.0.0/0"
     }
+  }
   tags = {
     Terraform = "true"
     Environment = "dev"
