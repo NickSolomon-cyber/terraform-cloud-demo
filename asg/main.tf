@@ -4,7 +4,7 @@ module "security_group" {
   description = "Example security group"
   vpc_id      = data.terraform_remote_state.vpc.outputs.vpc_id
   ingress_rules = {
-    https = {
+    mysql = {
       from_port   = 3306
       ip_protocol = "tcp"
       cidr_ipv4   = "10.0.0.0/16"
